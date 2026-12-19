@@ -110,7 +110,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: UniXNU/uefi-sheng
-          ref: 5ab39e04dc2a06476681588376efde1631f2bb33
+          ref: e1c225e226b2dc321e8d29b40d3ac75e2ddf863a
           path: uefi-sheng
           submodules: false
       - uses: actions/setup-python@v5
